@@ -1,0 +1,191 @@
+body{
+        margin-top: 0px;
+        margin-left: 0px;
+        margin-right: 0px;
+        margin-bottom: 0px;
+        background-color: burlywood;
+     }
+
+.typing{
+    width: 0;
+    height: 250px;
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 3px solid #000;
+    background-color: orange;
+    color: white;
+    font-size: 45px;
+    text-align: center;
+    font-family: arial;
+    animation: type 2s steps(25) forwards, blink 0.7s infinite;
+    }
+
+    
+    @keyframes type {
+    to {
+    width: 100%;
+    }
+    }
+
+    @keyframes blink {
+    50% {
+    border-right-color: transparent;
+    }
+    }
+
+    .listahorizontal{
+        list-style-type: none;
+        display: flex;
+        background-color: orangered;
+        margin-top: 0px;
+        cursor: pointer;
+        padding-bottom: 5px;
+        padding-top: 5px;
+    } 
+    .listahorizontal li{
+        margin-right: 400px;
+        font-size: 28px;
+        color: white;
+        font-family: arial;
+        cursor: pointer;
+    }
+    .item1{
+        text-decoration: none;
+        color: white;
+    }
+    .item1:hover{
+        color: black;
+    }
+ .item2{
+        text-decoration: none;
+          color: white;
+    }
+    .item2:hover{
+        color: black;
+    }
+     .item3{
+        text-decoration: none;
+          color: white;
+    }
+    .item3:hover{
+        color: black;
+    }
+    .titulo{
+        text-align: center;
+        margin-top: 200px;
+        font-size: 50px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    .titulo:hover{
+        background-color: #000;
+        color: orangered;
+        margin-left: 450px;
+        margin-right: 450px;
+        font-size: 55px;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    .titulo::selection{
+        background-color: orange;
+        color: #fff;
+    }
+ #butvt {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+
+  background-color: #ff4500;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  padding: 12px 15px;
+  font-size: 18px;
+  cursor: pointer;
+
+  display: none; /* começa escondido */
+}
+
+#butvt:hover {
+  background-color: #ffa500;
+}
+.mudacor1{
+    color: orangered;
+    font-size: 18px;
+}
+
+.mudacor2{
+     position: relative;
+  cursor: help;
+  color: blue;
+  text-decoration: underline;
+}
+.imgbalao1{
+    visibility: hidden;
+  position: absolute;
+  bottom: 125%;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 260px;
+  background: white;
+  border-radius: 6px;
+  padding: 10px;
+
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+  z-index: 10;
+}
+.imgbalao1 img{
+     width: 100%;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+.imgbalao1 p {
+    margin: 0;
+  font-size: 14px;
+  color: #333;
+}
+.mudacor2:hover .imgbalao1 {
+      visibility: visible;
+}
+.p1{
+    margin-left: 30px;
+    margin-right: 25px;
+}
+.p1::selection{
+    background-color: #fff;
+    color: #000;
+}
+.img1{
+    float: right;
+    margin-right: 300px;
+    height: 350px;
+    width: 400px;
+}
+.rodape{
+    background-color: orange;
+}
+.p2{
+    font-family: 'Times New Roman', Times, serif;
+    margin-left: 20px;
+}
+.p3{
+    margin-left: 30px;
+    text-align: justify;
+}
+p{
+    font-size: 15px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.p4{
+    margin-left: 30px;
+    text-align: justify;
+}
+.p5{
+    margin-left: 30px;
+    text-align: justify;
+}
+.p6{
+    margin-left: 30px;
+    text-align: justify;
+    margin-bottom: 100px;
+}

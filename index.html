@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Massas Paladar</title>
+    <link rel="stylesheet" href="massas paladar.css">
+</head>
+<body>
+    <script src="massas paladar.js"></script>
+
+  <div class="typing">
+     <h1 id="voltatopo">Massas Paladar</h1><br><br><br>
+  </div>
+
+  <div>
+    <ol class="listahorizontal">
+        <li>
+            <a class="item1" href="produto.html">Produtos</a>
+        </li>
+        <li>
+            <a class="item2" href="historia.html">História</a>
+        </li>
+        <li>
+            <a class="item3" href="contato.html">Contatos</a>
+        </li>
+    </ol>
+  </div>
+<br><br><br><br><br><br><br><br>
+
+  <img id="logo" src="file:///home/criancas/%C3%81rea%20de%20Trabalho/site%20final/imgs%20do%20site%20final/logo.jpeg" alt="">
+
+<br><br><br><br><br><br><br><br>
+    <h2 class="tipomassas">Tipos de Massas:</h2>
+    <br><br><br><br><br><br><br><br>
+    <h3 class="textocigarrete">Cigarrete:</h3><br><br><br>
+    <img class="cigarrete" src="file:///home/criancas/%C3%81rea%20de%20Trabalho/site%20final/imgs%20do%20site%20final/cigarrete.webp" alt="cigarrete"><br><br><br><br><br><br><br><br>
+    <h3 class="textocoxinha">Coxinha:</h3><br><br><br>
+    <img class="coxinha" src="file:///home/criancas/%C3%81rea%20de%20Trabalho/site%20final/imgs%20do%20site%20final/coxinha.jpeg" alt="coxinha"><br><br><br><br><br><br><br><br><br><br>
+    <h3 class="textopastel">Pastel:</h3><br><br><br>
+    <img class="pastel" src="file:///home/criancas/%C3%81rea%20de%20Trabalho/site%20final/imgs%20do%20site%20final/pastel.jpeg" alt="pastel"><br><br><br><br><br>
+   <h4 class="mtmais">E muito mais...</h4>
+   <br><br><br><br><br><br><br><br><br><br>
+
+   <button id="butvt" title="Voltar ao Topo">↑</button>
+  <script>
+    const btnTopo = document.getElementById("butvt");
+
+    window.addEventListener("scroll", () => {
+    if (window.scrollY > 200) {
+      btnTopo.style.display = "block";
+    } else {
+      btnTopo.style.display = "none";
+    }
+  });
+
+  btnTopo.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+  </script>
+   <div class="rodape">
+    <br><br><br><br><br><br><br><br>
+   </div>
+
+</body>
+</html>

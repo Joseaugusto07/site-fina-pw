@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historia</title>
+    <link rel="stylesheet" href="historia.css">
+</head>
+<body>
+    <script src="historia.js"></script>
+    <div class="typing">
+     <h1>Massas Paladar</h1><br><br><br>
+  </div>
+
+ <div>
+    <ol class="listahorizontal">
+        <li>
+            <a class="item1" href="index.html">Home</a>
+        </li>
+        <li>
+            <a class="item2" href="produto.html">Produtos</a>
+        </li>
+        <li>
+            <a class="item3" href="contato.html">Contatos</a>
+        </li>
+    </ol>
+  </div>
+
+    <h1 class="titulo">Essa é a historia da</h1>
+    <script>
+        const titulo = document.querySelector(".titulo");
+
+        titulo.addEventListener("mouseover", () => {
+            titulo.textContent = "Massas Paladar...";
+        });
+
+        titulo.addEventListener("mouseout", () => {
+            titulo.textContent = "Essa é a historia da";
+        });
+        </script>
+        
+        <button id="butvt" title="Voltar ao Topo">↑</button>
+
+        <script>
+    const btnTopo = document.getElementById("butvt");
+
+    window.addEventListener("scroll", () => {
+    if (window.scrollY > 200) {
+      btnTopo.style.display = "block";
+    } else {
+      btnTopo.style.display = "none";
+    }
+  });
+
+  btnTopo.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+  </script>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    <p class="p1">
+        <span class="mudacor1">Massas Paladar</span> foi criada pelos meus avós:Rene e Elaine. Juntos criaram essa marca de massas para venderem.Começaram em uma <span class="mudacor2">pastelaria <span class="imgbalao1"><img src="imgs do site final/imagempastelaria.jpeg" alt="pastelaria">Pastelaria é um termo usado para se referir a um lugar onde se vende salgados(como cigarrete,coxinha ou pastel),e muitas outras coisas.</span></span>,onde os filhos tambem ajudavam,era um trabalho para toda família.
+    </p>
+    <img class="img1" src="file:///home/criancas/%C3%81rea%20de%20Trabalho/site%20final/imgs%20do%20site%20final/vovoevovo.jpeg" alt="">
+<br><br><br><br><br><br>
+ <p class="p2">
+  As Massas Paladar nasceram do amor pela culinária e do desejo de eternizar memórias. Idealizada por Renê Miranda Bernardes, fundador e grande apaixonado por cozinhar, a empresa surgiu com um propósito muito especial: deixar para seus filhos e netos uma herança que pudesse ser vista, compartilhada e, acima de tudo, saboreada — algo que fizesse as pessoas se lembrarem dele a cada refeição.
+ </p>
+ <br><br><br><br><br><br><br><br>
+ <p class="p3">
+Durante anos, Renê dedicou-se ao desenvolvimento da receita perfeita da massa de pastel, dando início a uma trajetória marcada por cuidado, paciência e excelência. Com o tempo, buscou aprimoramento por meio de cursos de culinária e passou a dividir esse sonho com sua esposa, Elaine, também amante da cozinha, que contribuiu com talento e carinho no aperfeiçoamento de diversas receitas.
+ </p>
+ <br><br>
+ <p class="p4">
+Aos poucos, o portfólio foi crescendo. Produziam salgados para festas, mas ficaram especialmente conhecidos pelos famosos macarrões caseiros recheados, que conquistaram paladares por onde passaram. Mantendo viva a tradição da família, replicavam ainda a receita da vó Ruth, como a batata recheada frita e a parmegiana de boi — verdadeiros sucessos.
+ </p>
+ <p class="p5">
+Com qualidade e sabor inconfundíveis, os produtos das Massas Paladar passaram a ser comercializados em restaurantes, supermercados e cidades vizinhas. Temperos caseiros, nhoque, canudinho recheado com doce de leite, panceta recheada e muitas outras delícias também faziam parte desse universo gastronômico criado com dedicação e amor.
+</p>
+<p class="p6">
+Cada receita carregava mais do que ingredientes: carregava história, afeto e identidade. Assim, as Massas Paladar construiram seu nome e deixaram sua marca, fazendo história em nossa cidade e levando à mesa das pessoas o verdadeiro sabor da comida feita com alma.
+</p>
+
+ <div class="rodape">
+    <br><br><br><br><br><br><br><br>
+   </div>
+</body>
+</html>

@@ -1,0 +1,129 @@
+body{
+        margin-top: 0px;
+        margin-left: 0px;
+        margin-right: 0px;
+        margin-bottom: 0px;
+        background-color: burlywood;
+     }
+
+.typing{
+    width: 0;
+    height: 250px;
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 3px solid #000;
+    background-color: orange;
+    color: white;
+    font-size: 45px;
+    text-align: center;
+    font-family: arial;
+    animation: type 2s steps(25) forwards, blink 0.7s infinite;
+    }
+
+    
+    @keyframes type {
+    to {
+    width: 100%;
+    }
+    }
+
+    @keyframes blink {
+    50% {
+    border-right-color: transparent;
+    }
+    }
+
+    .listahorizontal{
+        list-style-type: none;
+        display: flex;
+        background-color: orangered;
+        margin-top: 0px;
+        cursor: pointer;
+        padding-bottom: 5px;
+        padding-top: 5px;
+    } 
+    .listahorizontal li{
+        margin-right: 400px;
+        font-size: 28px;
+        color: white;
+        font-family: arial;
+        cursor: pointer;
+    }
+    .item1{
+        text-decoration: none;
+        color: white;
+    }
+    .item1:hover{
+        color: black;
+    }
+ .item2{
+        text-decoration: none;
+          color: white;
+    }
+    .item2:hover{
+        color: black;
+    }
+     .item3{
+        text-decoration: none;
+          color: white;
+    }
+    .item3:hover{
+        color: black;
+    }
+.titulo{
+    text-align: center;
+    font-size: 32px;
+}
+.imginsta{
+    height:20px ;
+    width: 20px;
+}
+.titulo2{
+    font-size: 15px;
+}
+.linkinsta{
+    text-decoration: none;
+    color: orangered;
+}
+.divinsta{
+    margin-left: 40px;
+}
+.rene{
+    text-decoration: none;
+    color: orangered;
+}
+.elaine{
+    color: orangered;
+    text-decoration: none;
+}
+.rodape{
+    background-color: orange;
+}
+.butinsta {
+  background-image: url('file:///home/criancas/%C3%81rea%20de%20Trabalho/site%20final/imgs%20do%20site%20final/imginsta2.png');
+  background-size: cover;
+  width: 40px;  
+  height: 40px; 
+  border: none;
+  cursor: pointer;
+  outline: none;
+  margin-left: 600px;
+  margin-bottom: 70px;
+}
+.butinsta:hover {
+  opacity: 0.8; 
+}
+.titulo3{
+    font-size: 15px;
+}
+.divinfo{
+    margin-left: 1000px;
+    margin-top: -140px;
+}
+.endereco1{
+    text-decoration: none;
+    color: orangered;
+}
+.rodape{
+    background-color: orange;
+}

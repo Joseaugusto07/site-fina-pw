@@ -1,0 +1,167 @@
+    body{
+        margin-top: 0px;
+        margin-left: 0px;
+        margin-right: 0px;
+        margin-bottom: 0px;
+        background-color: burlywood;
+     }
+
+.typing{
+    width: 0;
+    height: 250px;
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 3px solid #000;
+    background-color: orange;
+    color: white;
+    font-size: 45px;
+    text-align: center;
+    font-family: arial;
+    animation: type 2s steps(25) forwards, blink 0.7s infinite;
+    }
+
+    
+    @keyframes type {
+    to {
+    width: 100%;
+    }
+    }
+
+    @keyframes blink {
+    50% {
+    border-right-color: transparent;
+    }
+    }
+
+    .listahorizontal{
+        list-style-type: none;
+        display: flex;
+        background-color: orangered;
+        margin-top: 0px;
+        cursor: pointer;
+        padding-bottom: 5px;
+        padding-top: 5px;
+    } 
+    .listahorizontal li{
+        margin-right: 400px;
+        font-size: 28px;
+        color: white;
+        font-family: arial;
+        cursor: pointer;
+    }
+    .item1{
+        text-decoration: none;
+        color: white;
+    }
+    .item1:hover{
+        color: black;
+    }
+ .item2{
+        text-decoration: none;
+          color: white;
+    }
+    .item2:hover{
+        color: black;
+    }
+     .item3{
+        text-decoration: none;
+          color: white;
+    }
+    .item3:hover{
+        color: black;
+    }
+    .tipomassas{
+        text-align: center;
+        color: brown;
+        font-size: 52px;
+        font-family: Helvetica;
+    }
+    #logo{
+        margin-left: 400px;
+        height: 300px;
+        width: 500px;
+    }
+    #logo:hover{
+        transform: scale(1.3);
+    }
+    .tipomassas::selection{
+        color: white; 
+    }
+
+    .cigarrete{
+        width: 300px;  
+        height: 300px;            
+  transition: transform 0.3s ease; 
+ margin-left: 500px;
+    }
+    .cigarrete:hover{
+        transform: scale(1.5);
+        cursor: pointer;
+    }
+    .textocigarrete{
+        text-align: center;
+        font-size: 28px;
+    }
+
+    .coxinha{
+        width: 350px;
+        height: 300px;
+        transition: transform 0.3s ease; 
+        margin-left: 500px;
+    }
+    .coxinha:hover{
+         transform: scale(1.5);
+         cursor: pointer;
+    }
+    .textocoxinha{
+        text-align: center;
+        font-size: 28px;
+    }
+
+    .textopastel{
+        font-size: 28px;
+        text-align: center;
+    }
+    .pastel{
+        width: 350px;
+        height: 300px;
+         transition: transform 0.3s ease; 
+        margin-left: 500px;
+    }
+    .pastel:hover{
+          transform: scale(1.5);
+          cursor: pointer;
+    }
+
+    .mtmais{
+        float: right;
+        font-size: 25px;
+    }
+    .mtmais::selection{
+        background-color: white;
+    }
+
+    .rodape{
+        background-color: orange;
+    }
+
+   #butvt {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+
+  background-color: orangered;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  padding: 12px 15px;
+  font-size: 18px;
+  cursor: pointer;
+
+  display: none; /* começa escondido */
+}
+
+#butvt:hover {
+  background-color: orange;
+}
